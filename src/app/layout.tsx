@@ -6,9 +6,9 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const mono = JetBrains_Mono({ variable: "--font-mono-jb", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Varsha · Portfolio",
+  title: "Varsha · Full-stack developer",
   description:
-    "Portfolio of Varsha, featuring varsha-store: a full-stack e-commerce storefront built with Next.js, Supabase and a Dockerized order microservice.",
+    "Varsha is a full-stack developer and IT engineering graduate in Australia, building web apps with React, Next.js, Node.js and PostgreSQL.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

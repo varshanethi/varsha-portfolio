@@ -1,13 +1,13 @@
 # Varsha · Portfolio
 
-A one-page portfolio built with **Next.js 16** and **Tailwind CSS v4** that showcases **varsha-store**, a full-stack e-commerce storefront.
+Personal portfolio of **Varsha**, a full-stack developer and engineering graduate in Information Technology based in Australia. Built with **Next.js 16** and **Tailwind CSS v4**.
 
 The page covers:
 
-- **The project** — screenshots of the home, shop, product and mobile views
-- **Features** — catalog search and filters, protected checkout, oversell-proof orders, PDF invoices
-- **Architecture** — Next.js storefront (BFF) → Express order service → Supabase
-- **Tech stack** and a **contact** section (contact@nvarsha.com)
+- **Hero & profile card** — who I am and what I focus on
+- **About** and **Skills** — frontend, backend, data and DevOps tools
+- **Featured project: varsha-store** — screenshots, highlights, architecture and stack of a full-stack e-commerce storefront
+- **Education** and **Contact** (contact@nvarsha.com, GitHub)
 
 ## Run locally
 
