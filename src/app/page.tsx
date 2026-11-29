@@ -4,7 +4,7 @@ import shopShot from "../../public/screens/shop.png";
 import productShot from "../../public/screens/product.png";
 import mobileShot from "../../public/screens/mobile.png";
 
-const EMAIL = "support@nvarsha.com";
+const EMAIL = "contact@nvarsha.com";
 
 const NAV = [
   { href: "#project", label: "Project" },

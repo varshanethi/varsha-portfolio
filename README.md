@@ -7,7 +7,7 @@ The page covers:
 - **The project** — screenshots of the home, shop, product and mobile views
 - **Features** — catalog search and filters, protected checkout, oversell-proof orders, PDF invoices
 - **Architecture** — Next.js storefront (BFF) → Express order service → Supabase
-- **Tech stack** and a **contact** section (support@nvarsha.com)
+- **Tech stack** and a **contact** section (contact@nvarsha.com)
 
 ## Run locally
 
