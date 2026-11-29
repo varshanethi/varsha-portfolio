@@ -18,14 +18,20 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Build
+## Build & deploy (Cloudflare)
+
+The site is a **static export**: `npm run build` writes plain HTML/CSS/JS to `out/`, and
+`wrangler.jsonc` tells Cloudflare to serve that folder as static assets (no server code runs).
 
 ```bash
-npm run build
-npm start
+npm run preview   # build + serve locally with wrangler at http://localhost:8787
+npm run deploy    # build + deploy to Cloudflare
 ```
 
-The page is fully static, so it can be hosted on Vercel, Cloudflare Pages or any static/Node host.
+When Cloudflare builds from GitHub, use:
+
+- **Build command:** `npm run build`
+- **Deploy command:** `npx wrangler deploy`
 
 ## Updating the screenshots
 

@@ -1,0 +1,12 @@
+// Cloudflare Workers config: serves the static export in `out/` as assets.
+// There is no Worker script, so nothing runs (or can crash) per request.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "varsha-portfolio",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
