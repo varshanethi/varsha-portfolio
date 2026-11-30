@@ -6,6 +6,7 @@ import mobileShot from "../../public/screens/mobile.png";
 
 const EMAIL = "contact@nvarsha.com";
 const GITHUB = "https://github.com/varshanethi";
+const STORE_URL = "https://shop.nvarsha.com";
 
 const NAV = [
   { href: "#about", label: "About" },
@@ -257,9 +258,26 @@ export default function Home() {
               body="A full-stack e-commerce storefront I designed and built end to end: a Next.js storefront, a Dockerized order microservice, and a secured Supabase database with transactional checkout."
             />
 
-            <BrowserFrame url="varsha-store · home">
-              <Image src={homeShot} alt="varsha-store home page with purple hero and perk cards" placeholder="blur" className="h-auto w-full" />
-            </BrowserFrame>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={STORE_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-brand-600 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-brand-600/30 transition hover:-translate-y-0.5 hover:bg-brand-700"
+              >
+                Visit the live site <span aria-hidden>↗</span>
+              </a>
+              <span className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2 font-mono text-xs font-semibold text-emerald-700">
+                <span className="size-2 rounded-full bg-emerald-500" />
+                Live at shop.nvarsha.com
+              </span>
+            </div>
+
+            <a href={STORE_URL} target="_blank" rel="noreferrer" className="block transition hover:-translate-y-1" aria-label="Open varsha-store live">
+              <BrowserFrame url="shop.nvarsha.com">
+                <Image src={homeShot} alt="varsha-store home page with purple hero and perk cards" placeholder="blur" className="h-auto w-full" />
+              </BrowserFrame>
+            </a>
 
             <div className="grid gap-8 lg:grid-cols-2">
               <div className="rounded-3xl border border-neutral-200/80 bg-surface p-6 sm:p-8">
@@ -310,14 +328,14 @@ export default function Home() {
 
             <div className="grid gap-6 lg:grid-cols-5">
               <figure className="min-w-0 lg:col-span-3">
-                <BrowserFrame url="varsha-store · /shop">
+                <BrowserFrame url="shop.nvarsha.com/shop">
                   <Image src={shopShot} alt="Shop page with search, category filters and product grid" placeholder="blur" className="h-auto w-full" />
                 </BrowserFrame>
                 <figcaption className="mt-3 text-sm text-neutral-500">Shop page: search, filters, sorting and product grid.</figcaption>
               </figure>
               <div className="grid min-w-0 gap-6 lg:col-span-2">
                 <figure className="min-w-0">
-                  <BrowserFrame url="varsha-store · /products/…">
+                  <BrowserFrame url="shop.nvarsha.com/products/…">
                     <Image src={productShot} alt="Product detail page for the Merino Crew Sweater" placeholder="blur" className="h-auto w-full" />
                   </BrowserFrame>
                   <figcaption className="mt-3 text-sm text-neutral-500">Product page with live stock.</figcaption>
